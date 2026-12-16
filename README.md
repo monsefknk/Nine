@@ -1,5 +1,6 @@
 # Nine — Sudoku that teaches you why
 
+[![CI](https://github.com/monsefknk/Nine/actions/workflows/ci.yml/badge.svg)](https://github.com/monsefknk/Nine/actions/workflows/ci.yml)
 ![Swift 6](https://img.shields.io/badge/Swift-6-F05138?logo=swift&logoColor=white)
 ![iOS 17](https://img.shields.io/badge/iOS-17%2B-000?logo=apple)
 ![SwiftUI](https://img.shields.io/badge/SwiftUI-Grid-0A84FF)
